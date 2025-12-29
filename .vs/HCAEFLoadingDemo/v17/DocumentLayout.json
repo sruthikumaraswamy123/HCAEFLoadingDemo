@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SruthiBandi\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|c:\\sruthibandi\\hcaefloadingdemo\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0241379A-E0ED-4CC6-B617-C2D8DDE8DFA2}|HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:26:31.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:26:24.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Program.cs",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:22:43.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\appsettings.json",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeToolTip": "HCAEFLoadingDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:20:51.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA2wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:19:11.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HCAEFLoadingDemo",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "RelativeToolTip": "HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T06:18:22.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Models\\Shift.cs",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Models\\Shift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:17:12.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "ToolTip": "C:\\SruthiBandi\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:16:14.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
